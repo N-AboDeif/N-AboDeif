@@ -10,20 +10,12 @@
   <br />
 
   <!-- Social & Portfolio Links -->
-  <p align="center">
-    <a href="https://nourabodeif.vercel.app/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=vercel&logoColor=E2E8F0" alt="Portfolio" />
-    </a>
-    <a href="https://www.linkedin.com/in/nour-abodeif" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=E2E8F0" alt="LinkedIn" />
-    </a>
-    <a href="https://khamsat.com/user/nour_abodeif" target="_blank">
-      <img src="https://img.shields.io/badge/Khamsat-161B22?style=for-the-badge&logo=freelancer&logoColor=E2E8F0" alt="Khamsat" />
-    </a>
-    <a href="mailto:abodeifwd@gmail.com">
-      <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=E2E8F0" alt="Email" />
-    </a>
-  </p>
+ <p align="center">
+  <a href="https://nourabodeif.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=vercel&logoColor=E2E8F0" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/nour-abodeif" target="_blank"><img src="https://img.shields.io/badge/in-LinkedIn-161B22?style=for-the-badge&labelColor=334155" alt="LinkedIn" /></a>
+  <a href="https://khamsat.com/user/nour_abodeif" target="_blank"><img src="https://img.shields.io/badge/Khamsat-161B22?style=for-the-badge&logo=freelancer&logoColor=E2E8F0" alt="Khamsat" /></a>
+  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=E2E8F0" alt="Email" /></a>
+</p>
 
   <!-- Profile Views -->
   <img src="https://komarev.com/ghpvc/?username=N-AboDeif&label=Profile%20Views&color=334155&style=flat-square" alt="Profile Views" />
